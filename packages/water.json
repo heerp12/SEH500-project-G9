@@ -1,0 +1,155 @@
+{
+ "pkg_id": 1,
+ "name": "water",
+ "dim": 2,
+ "grid": {
+  "nx": 33,
+  "ny": 33,
+  "nz": 1,
+  "origin": [
+   0,
+   0,
+   0
+  ],
+  "step": [
+   1,
+   1,
+   1
+  ],
+  "units": "m"
+ },
+ "nodes": [
+  {
+   "slot_id": 0,
+   "node_id": 0,
+   "x": 4,
+   "y": 16,
+   "z": 0.0
+  },
+  {
+   "slot_id": 1,
+   "node_id": 1,
+   "x": 16,
+   "y": 4,
+   "z": 0.0
+  },
+  {
+   "slot_id": 2,
+   "node_id": 2,
+   "x": 16,
+   "y": 16,
+   "z": 0.0
+  },
+  {
+   "slot_id": 3,
+   "node_id": 3,
+   "x": 16,
+   "y": 28,
+   "z": 0.0
+  },
+  {
+   "slot_id": 4,
+   "node_id": 4,
+   "x": 28,
+   "y": 16,
+   "z": 0.0
+  }
+ ],
+ "channels": [
+  {
+   "name": "pH",
+   "unit": "pH",
+   "cmap": "RdYlGn",
+   "vmin": 5.5,
+   "vmax": 8.0,
+   "alarm_below": 6.5
+  },
+  {
+   "name": "turbidity",
+   "unit": "NTU",
+   "cmap": "YlOrBr",
+   "vmin": 0,
+   "vmax": 40,
+   "alarm_above": 25
+  },
+  {
+   "name": "temperature",
+   "unit": "degC",
+   "cmap": "coolwarm",
+   "vmin": 10,
+   "vmax": 16
+  }
+ ],
+ "sim": {
+  "base": [
+   7.2,
+   5.0,
+   12.0
+  ],
+  "grad": [
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    0.15,
+    0,
+    0
+   ],
+   [
+    0,
+    0.03,
+    0
+   ]
+  ],
+  "gain": [
+   -0.4,
+   12.0,
+   0.6
+  ],
+  "noise": [
+   0.02,
+   0.5,
+   0.05
+  ],
+  "amp_max": 5.0,
+  "hot_default": {
+   "amp": 2.0,
+   "sigma": 5.0,
+   "rate_per_min": 0.2
+  },
+  "scenes": [
+   [],
+   [
+    {
+     "x": 6,
+     "y": 10,
+     "z": 0,
+     "amp": 2.5,
+     "sigma": 6,
+     "rate_per_min": 0.1
+    }
+   ],
+   [
+    {
+     "x": 6,
+     "y": 10,
+     "z": 0,
+     "amp": 2.0,
+     "sigma": 5,
+     "rate_per_min": 0.1
+    },
+    {
+     "x": 26,
+     "y": 24,
+     "z": 0,
+     "amp": 2.0,
+     "sigma": 5,
+     "rate_per_min": 0.1
+    }
+   ]
+  ]
+ },
+ "_note": "Must match k64f firmware source/packages/pkg_water.c"
+}
