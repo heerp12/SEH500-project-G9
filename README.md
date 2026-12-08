@@ -20,7 +20,6 @@ SEH500-project/                MCUXpresso IDE project (repository root)
 │   └─ util/perf.h             DWT cycle counter
 ├─ packages/                   water.json, silo.json (same parameters, for the host)
 ├─ host/                       Python host: protocol, link, receiver, render, verify
-└─ docs/AI_USAGE.md            GenAI usage log (required by the course)
 ```
 
 `host/`, `packages/` and `docs/` contain no C files, so the IDE does not build them.
